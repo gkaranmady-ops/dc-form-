@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Découvrez DC Formation à Orléans, ses formations professionnelles et son accompagnement.">
+
+    <title>DC Formation - Orléans</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#accueil" class="logo">
+                <img src="logo-dc-form.jpg" alt="Logo DC Formation">
+            </a>
+
+            <button class="menu-toggle"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation">
+                <a href="#accueil">Accueil</a>
+                <a href="#presentation">Présentation</a>
+                <a href="#formations">Formations</a>
+                <a href="#accompagnement">Accompagnement</a>
+                <a href="#entreprises">Entreprises</a>
+                <a href="#partenaires">Partenaires</a>
+                <a href="#contact" class="nav-contact">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section class="hero" id="accueil">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="small-title">DC FORMATION</span>
+
+                    <h1>Construisez votre avenir professionnel</h1>
+
+                    <p>
+                        Découvrez nos formations professionnelles
+                        et développez vos compétences avec DC Formation.
+                    </p>
+
+                    <a href="#formations" class="btn btn-primary">
+                        Découvrir nos formations
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- PRESENTATION -->
+        <section class="section" id="presentation">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="small-title">QUI SOMMES-NOUS ?</span>
+                    <h2>Présentation de DC Formation</h2>
+                </div>
+
+                <div class="presentation-content">
+
+                    <div>
+                        <p>
+                            DC Formation est un centre de formation situé
+                            à Orléans. Il propose plusieurs formations
+                            professionnelles destinées aux personnes
+                            souhaitant acquérir de nouvelles compétences,
+                            se former à un métier ou évoluer professionnellement.
+                        </p>
+
+                        <p>
+                            Le centre s'adresse également aux entreprises
+                            et aux partenaires souhaitant développer
+                            des collaborations.
+                        </p>
+                    </div>
+
+                    <div class="presentation-box">
+                        <h3>Notre objectif</h3>
+
+                        <p>
+                            Accompagner les apprenants dans leur parcours
+                            et leur projet professionnel.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FORMATIONS -->
+        <section class="section formations-section" id="formations">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="small-title">NOS PARCOURS</span>
+                    <h2>Nos formations</h2>
+
+                    <p>
+                        Découvrez les formations proposées
+                        par DC Formation.
+                    </p>
+                </div>
+
+                <!-- RECHERCHE ET FILTRES -->
+                <div class="formation-tools">
+
+                    <input
+                        type="search"
+                        id="formation-search"
+                        placeholder="Rechercher une formation..."
+                        aria-label="Rechercher une formation"
+                    >
+
+                    <div class="filters">
+
+                        <button class="filter-btn active" data-level="all" aria-pressed="true">
+                            Toutes
+                        </button>
+
+                        <button class="filter-btn" data-level="3" aria-pressed="false">
+                            Niveau 3
+                        </button>
+
+                        <button class="filter-btn" data-level="4" aria-pressed="false">
+                            Niveau 4
+                        </button>
+
+                        <button class="filter-btn" data-level="5" aria-pressed="false">
+                            Niveau 5
+                        </button>
+
+                    </div>
+                </div>
+
+
+                <!-- GRILLE DES FORMATIONS -->
+                <div class="formations-grid" id="formations-grid">
+
+                    <!-- FORMATION 1 -->
+                    <article class="formation-card" data-level="4">
+
+                        <div class="formation-number">01</div>
+                        <span class="level">Niveau 4</span>
+
+                        <h3>TP Conseiller Commercial</h3>
+
+                        <p>
+                            Une formation orientée vers la relation client
+                            et le développement commercial.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare au métier de
+                                conseiller commercial. Les informations
+                                détaillées sur le programme et les modalités
+                                sont à confirmer auprès du centre.
+                            </p>
+
+                            <a href="formation-conseiller-commercial.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FORMATION 2 -->
+                    <article class="formation-card" data-level="5">
+
+                        <div class="formation-number">02</div>
+                        <span class="level">Niveau 5</span>
+
+                        <h3>TP Négociateur Technico-Commercial</h3>
+
+                        <p>
+                            Une formation autour de la négociation,
+                            de la vente et du conseil commercial.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare au métier de
+                                négociateur technico-commercial.
+                                Le programme détaillé reste à compléter
+                                avec DC Formation.
+                            </p>
+
+                            <a href="formation-negociateur-technico-commercial.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FORMATION 3 -->
+                    <article class="formation-card" data-level="5">
+
+                        <div class="formation-number">03</div>
+                        <span class="level">Niveau 5</span>
+
+                        <h3>TP Responsable de Petite et Moyenne Structure</h3>
+
+                        <p>
+                            Une formation axée sur la gestion et
+                            le pilotage d'une structure.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare à des fonctions
+                                de responsabilité au sein d'une petite
+                                ou moyenne structure. Les détails du parcours
+                                sont à confirmer.
+                            </p>
+
+                            <a href="formation-responsable-petite-moyenne-structure.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FORMATION 4 -->
+                    <article class="formation-card" data-level="5">
+
+                        <div class="formation-number">04</div>
+                        <span class="level">Niveau 5</span>
+
+                        <h3>TP Monteur Audiovisuel</h3>
+
+                        <p>
+                            Une formation dans le domaine du montage
+                            et de la production audiovisuelle.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare aux activités
+                                liées au montage audiovisuel. Le contenu
+                                précis du programme reste à compléter.
+                            </p>
+
+                            <a href="formation-monteur-audiovisuel.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FORMATION 5 -->
+                    <article class="formation-card" data-level="3">
+
+                        <div class="formation-number">05</div>
+                        <span class="level">Niveau 3</span>
+
+                        <h3>TP Employé Polyvalent en Restauration</h3>
+
+                        <p>
+                            Une formation pour découvrir les métiers
+                            de la restauration.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare aux activités
+                                d'employé polyvalent en restauration.
+                                Les informations précises sont à confirmer.
+                            </p>
+
+                            <a href="formation-employe-polyvalent-restauration.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FORMATION 6 -->
+                    <article class="formation-card" data-level="3">
+
+                        <div class="formation-number">06</div>
+                        <span class="level">Niveau 3</span>
+
+                        <h3>TP Agent de Médiation, Information et Services (AMIS)</h3>
+
+                        <p>
+                            Une formation autour de l'accueil,
+                            de l'information et de la médiation.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare au métier d'agent
+                                de médiation, information et services.
+                                Le programme détaillé reste à compléter.
+                            </p>
+
+                            <a href="formation-agent-mediation-information-services.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+
+                    <!-- FORMATION 7 -->
+                    <article class="formation-card" data-level="5">
+
+                        <div class="formation-number">07</div>
+                        <span class="level">Niveau 5</span>
+
+                        <h3>TP Formateur Professionnel d'Adultes (FPA)</h3>
+
+                        <p>
+                            Une formation dédiée à la transmission
+                            des compétences et à la formation d'adultes.
+                        </p>
+
+                        <button class="details-btn" aria-expanded="false">
+                            En savoir plus <span>+</span>
+                        </button>
+
+                        <div class="formation-details" hidden>
+                            <p>
+                                Cette formation prépare au métier de
+                                formateur professionnel d'adultes.
+                                Les détails du parcours sont à confirmer.
+                            </p>
+
+                            <a href="formation-formateur-professionnel-adultes.html" class="details-link">
+                                Voir la fiche de la formation
+                            </a>
+                            <br>
+                            <a href="#contact" class="details-link">
+                                Demander des informations
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p id="no-result" class="no-result" hidden>
+                    Aucune formation ne correspond à votre recherche.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- ACCOMPAGNEMENT -->
+        <section class="section" id="accompagnement">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="small-title">VOTRE PARCOURS</span>
+                    <h2>Un accompagnement adapté</h2>
+                </div>
+
+                <div class="info-grid">
+
+                    <div class="info-card">
+                        <div class="info-icon">01</div>
+                        <h3>Orientation</h3>
+
+                        <p>
+                            Être accompagné dans la réflexion
+                            autour de son projet professionnel.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">02</div>
+                        <h3>Formation</h3>
+
+                        <p>
+                            Développer ses compétences dans
+                            le cadre d'un parcours de formation.
+                        </p>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">03</div>
+                        <h3>Insertion professionnelle</h3>
+
+                        <p>
+                            Préparer la suite de son parcours
+                            et son évolution professionnelle.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ENTREPRISES -->
+        <section class="section business-section" id="entreprises">
+            <div class="container business-content">
+
+                <span class="small-title">PROFESSIONNELS</span>
+
+                <h2>Vous êtes une entreprise ?</h2>
+
+                <p>
+                    DC Formation s'adresse également aux entreprises
+                    souhaitant développer leurs compétences et
+                    envisager des collaborations.
+                </p>
+
+                <a href="#contact" class="btn btn-light">
+                    Nous contacter
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- PARTENAIRES -->
+        <section class="section" id="partenaires">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="small-title">ENSEMBLE</span>
+                    <h2>Nos partenaires</h2>
+
+                    <p>
+                        Un espace dédié aux partenaires et aux
+                        collaborations de DC Formation.
+                    </p>
+                </div>
+
+                <div class="partner-box">
+                    <p>
+                        Les informations et les logos des partenaires
+                        seront ajoutés lorsque les éléments seront disponibles.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="small-title">ÉCHANGEONS</span>
+                    <h2>Contactez-nous</h2>
+
+                    <p>
+                        Une question sur une formation ou un projet ?
+                        Contactez DC Formation.
+                    </p>
+                </div>
+
+                <div class="contact-content">
+
+                    <!-- COORDONNEES -->
+                    <div class="contact-information">
+
+                        <h3>Nos coordonnées</h3>
+
+                        <p>
+                            <strong>Adresse :</strong><br>
+                            24 Boulevard Alexandre Martin,<br>
+                            45000 Orléans
+                        </p>
+
+                        <p>
+                            <strong>Téléphone :</strong><br>
+                            <a href="tel:0782648131">
+                                07 82 64 81 31
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>E-mail :</strong><br>
+                            <a href="mailto:laurent.amiens@csform.fr">
+                                laurent.amiens@csform.fr
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Horaires :</strong><br>
+                            Du lundi au vendredi :<br>
+                            9h00 – 12h00<br>
+                            13h30 – 17h00
+                        </p>
+
+                    </div>
+
+
+                    <!-- FORMULAIRE -->
+                    <form class="contact-form" id="contact-form">
+
+                        <label for="name">Nom et prénom</label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            required
+                        >
+
+                        <label for="email">Adresse e-mail</label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            autocomplete="email"
+                            required
+                        >
+
+                        <label for="subject">Sujet</label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject"
+                            required
+                        >
+
+                        <label for="message">Votre message</label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            required
+                        ></textarea>
+
+                        <button type="submit" class="btn btn-primary">
+                            Envoyer le message
+                        </button>
+
+                        <p
+                            id="form-message"
+                            class="form-message"
+                            aria-live="polite"
+                        ></p>
+
+                    </form>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <p>
+                © <span id="current-year"></span>
+                DC Formation. Tous droits réservés.
+            </p>
+
+            <a href="mentions-legales.html">Mentions légales</a>
+
+            <a href="#accueil">Retour en haut ↑</a>
+
+        </div>
+    </footer>
+
+</body>
+</html>
