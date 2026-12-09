@@ -1,17 +1,14 @@
 
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="TP Monteur Audiovisuel (niveau 5) à DC Formation, Orléans.">
-
-    <title>TP Monteur Audiovisuel - DC Formation Orléans</title>
+    <title>TP Monteur Audiovisuel - DC Formation</title>
+    <meta name="description" content="Découvrez le titre professionnel Monteur Audiovisuel de niveau 5 proposé par DC Formation à Orléans.">
 
     <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -20,23 +17,20 @@
     <header class="header">
         <div class="container header-content">
 
-            <a href="index.html#accueil" class="logo">
-                <img src="logo-dc-form.jpg" alt="Logo DC Formation">
+            <a href="index.html" class="logo">
+                <img src="logo-dc-form.jpg" alt="DC Formation">
             </a>
 
             <button class="menu-toggle"
-                aria-label="Ouvrir le menu"
-                aria-expanded="false">
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
                 ☰
             </button>
 
-            <nav class="navigation">
-                <a href="index.html#accueil">Accueil</a>
-                <a href="index.html#presentation">Présentation</a>
-                <a href="index.html#formations">Formations</a>
-                <a href="index.html#accompagnement">Accompagnement</a>
-                <a href="index.html#entreprises">Entreprises</a>
-                <a href="index.html#partenaires">Partenaires</a>
+            <nav class="navigation" id="main-navigation">
+                <a href="index.html">Accueil</a>
+                <a href="index.html#formations">Nos formations</a>
                 <a href="index.html#contact" class="nav-contact">Contact</a>
             </nav>
 
@@ -45,97 +39,271 @@
 
     <main>
 
-        <!-- EN-TETE DE LA PAGE -->
-        <section class="page-hero" id="accueil">
-            <div class="container">
+        <!-- HERO -->
+        <section class="cc-hero">
+            <div class="container cc-hero-inner">
 
-                <p class="breadcrumb">
-                    <a href="index.html">Accueil</a> /
-                    <a href="index.html#formations">Formations</a>
-                </p>
+                <a href="index.html#formations" class="cc-back">
+                    ← Retour aux formations
+                </a>
 
-                <span class="small-title">NIVEAU 5</span>
-                <h1>TP Monteur Audiovisuel</h1>
-                <p>Une formation dans le domaine du montage et de la production audiovisuelle.</p>
+                <div class="cc-hero-content">
+
+                    <div class="cc-hero-text">
+                        <span class="cc-eyebrow">FORMATION PROFESSIONNELLE</span>
+
+                        <h1>Monteur<br>Audiovisuel</h1>
+
+                        <p>
+                            Apprenez à réaliser et monter des contenus vidéo
+                            pour donner vie à des projets audiovisuels.
+                        </p>
+
+                        <div class="cc-hero-tags">
+                            <span>Titre professionnel</span>
+                            <span>Niveau 5</span>
+                        </div>
+
+                        <a href="#cc-contact" class="cc-hero-button">
+                            Demander des renseignements
+                            <span>→</span>
+                        </a>
+                    </div>
+
+                    <div class="cc-hero-visual">
+                        <div class="cc-visual-card">
+                            <span class="cc-visual-label">VOTRE OBJECTIF</span>
+                            <strong>Donner vie<br>à vos projets vidéo.</strong>
+                            <div class="cc-visual-line"></div>
+                            <p>
+                                Image · Montage · Vidéo · Audiovisuel
+                            </p>
+                        </div>
+                        <div class="cc-visual-number">05</div>
+                    </div>
+
+                </div>
 
             </div>
         </section>
 
-        <!-- CONTENU -->
-        <section class="section">
-            <div class="container detail-layout">
+        <!-- INFORMATIONS RAPIDES -->
+        <section class="cc-info-bar">
+            <div class="container cc-info-grid">
 
-                <div>
-                    <h2>Présentation</h2>
-
-                    <p>
-                        Cette formation prépare aux activités liées au montage
-                        audiovisuel. Le contenu précis du programme reste à
-                        compléter avec DC Formation.
-                    </p>
-
-                    <h2 class="detail-subtitle">Informations pratiques</h2>
-
-                    <ul class="detail-list">
-                        <li>
-                            <strong>Niveau du titre professionnel</strong>
-                            <span>Niveau 5</span>
-                        </li>
-
-                        <li>
-                            <strong>Objectifs de la formation</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Compétences développées</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Programme</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Durée</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Conditions d'accès</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Modalités de formation</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-                    </ul>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Certification</span>
+                    <strong>Titre professionnel</strong>
                 </div>
 
-                <aside class="presentation-box">
-                    <h3>Une question sur cette formation ?</h3>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Niveau</span>
+                    <strong>Niveau 5</strong>
+                </div>
 
-                    <p>
-                        Contactez DC Formation pour connaître les modalités
-                        d'inscription ou de candidature.
-                    </p>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Domaine</span>
+                    <strong>Audiovisuel</strong>
+                </div>
 
-                    <p>
-                        <a href="tel:0782648131">07 82 64 81 31</a><br>
-                        <a href="mailto:laurent.amiens@csform.fr">laurent.amiens@csform.fr</a>
-                    </p>
-
-                    <a href="index.html#contact" class="btn btn-primary btn-dark">
-                        Nous contacter
-                    </a>
-                </aside>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Lieu</span>
+                    <strong>Orléans</strong>
+                </div>
 
             </div>
+        </section>
 
-            <div class="container back-link">
-                <a href="index.html#formations">← Retour aux formations</a>
+        <!-- PRESENTATION DU METIER -->
+        <section class="cc-section">
+            <div class="container">
+
+                <div class="cc-intro-grid">
+
+                    <div>
+                        <span class="cc-section-label">DÉCOUVRIR LE MÉTIER</span>
+                        <h2>Un métier au cœur<br>de la création vidéo</h2>
+                    </div>
+
+                    <div class="cc-intro-text">
+                        <p>
+                            Le monteur audiovisuel participe à la réalisation
+                            de contenus vidéo. Il intervient notamment dans
+                            le travail de montage à partir des images et des
+                            sons enregistrés.
+                        </p>
+
+                        <p>
+                            Il organise les séquences, construit le rythme
+                            du projet et contribue à produire une vidéo
+                            cohérente selon les objectifs demandés.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- MISSIONS -->
+        <section class="cc-missions">
+            <div class="container">
+
+                <div class="cc-heading">
+                    <span class="cc-section-label">LES ACTIVITÉS DU MÉTIER</span>
+                    <h2>Quelles seront vos missions ?</h2>
+                    <p>
+                        Le monteur audiovisuel intervient à différentes
+                        étapes de la réalisation d'un contenu vidéo.
+                    </p>
+                </div>
+
+                <div class="cc-mission-grid">
+
+                    <article class="cc-mission-card">
+                        <span class="cc-mission-number">01</span>
+                        <h3>Préparer</h3>
+                        <p>
+                            Organiser les médias et préparer les éléments
+                            nécessaires au montage.
+                        </p>
+                    </article>
+
+                    <article class="cc-mission-card">
+                        <span class="cc-mission-number">02</span>
+                        <h3>Monter</h3>
+                        <p>
+                            Sélectionner et assembler les séquences
+                            pour construire une vidéo.
+                        </p>
+                    </article>
+
+                    <article class="cc-mission-card">
+                        <span class="cc-mission-number">03</span>
+                        <h3>Finaliser</h3>
+                        <p>
+                            Travailler le rythme, l'image et le son
+                            pour finaliser le montage.
+                        </p>
+                    </article>
+
+                    <article class="cc-mission-card">
+                        <span class="cc-mission-number">04</span>
+                        <h3>Exporter</h3>
+                        <p>
+                            Préparer et exporter le contenu vidéo
+                            selon le format de diffusion attendu.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INFORMATIONS FORMATION -->
+        <section class="cc-section cc-training">
+            <div class="container">
+
+                <div class="cc-heading">
+                    <span class="cc-section-label">VOTRE PARCOURS</span>
+                    <h2>Les informations sur la formation</h2>
+                    <p>
+                        Retrouvez les informations pratiques concernant
+                        le parcours de formation.
+                    </p>
+                </div>
+
+                <div class="cc-training-grid">
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">01</span>
+                        <h3>Objectifs</h3>
+                        <p>
+                            Les objectifs pédagogiques seront précisés
+                            par DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">02</span>
+                        <h3>Programme</h3>
+                        <p>
+                            Le contenu détaillé du programme sera confirmé
+                            par DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">03</span>
+                        <h3>Durée</h3>
+                        <p>
+                            Durée et rythme de la formation à confirmer
+                            avec le centre.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">04</span>
+                        <h3>Admission</h3>
+                        <p>
+                            Conditions d'accès et modalités de candidature
+                            à confirmer avec DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">05</span>
+                        <h3>Évaluation</h3>
+                        <p>
+                            Modalités de validation et d'évaluation
+                            à confirmer avec le centre.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">06</span>
+                        <h3>Débouchés</h3>
+                        <p>
+                            Les métiers accessibles et les débouchés
+                            seront précisés par DC Formation.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="cc-note">
+                    Les informations pédagogiques et les modalités
+                    définitives sont à valider auprès de DC Formation.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="cc-contact" id="cc-contact">
+            <div class="container cc-contact-inner">
+
+                <div>
+                    <span class="cc-section-label">DC FORMATION · ORLÉANS</span>
+                    <h2>Un projet de formation ?</h2>
+                    <p>
+                        Contactez notre équipe pour obtenir des renseignements
+                        sur le TP Monteur Audiovisuel.
+                    </p>
+                </div>
+
+                <div class="cc-contact-actions">
+                    <a href="tel:0782648131" class="cc-contact-primary">
+                        07 82 64 81 31
+                    </a>
+
+                    <a href="mailto:laurent.amiens@csform.fr"
+                       class="cc-contact-secondary">
+                        Envoyer un e-mail →
+                    </a>
+                </div>
+
             </div>
         </section>
 
@@ -144,18 +312,16 @@
     <!-- FOOTER -->
     <footer class="footer">
         <div class="container footer-content">
-
             <p>
                 © <span id="current-year"></span>
-                DC Formation. Tous droits réservés.
+                DC Formation - Tous droits réservés
             </p>
 
             <a href="mentions-legales.html">Mentions légales</a>
-
-            <a href="#accueil">Retour en haut ↑</a>
-
         </div>
     </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>

@@ -6,9 +6,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="TP Responsable de Petite et Moyenne Structure (niveau 5) à DC Formation, Orléans.">
+    <title>TP Responsable de Petite et Moyenne Structure | DC Formation</title>
 
-    <title>TP Responsable de Petite et Moyenne Structure - DC Formation Orléans</title>
+    <meta name="description" content="Découvrez le TP Responsable de Petite et Moyenne Structure (niveau 5) proposé par DC Formation à Orléans.">
 
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
@@ -25,12 +25,13 @@
             </a>
 
             <button class="menu-toggle"
-                aria-label="Ouvrir le menu"
-                aria-expanded="false">
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
                 ☰
             </button>
 
-            <nav class="navigation">
+            <nav class="navigation" id="main-navigation">
                 <a href="index.html#accueil">Accueil</a>
                 <a href="index.html#presentation">Présentation</a>
                 <a href="index.html#formations">Formations</a>
@@ -45,97 +46,237 @@
 
     <main>
 
-        <!-- EN-TETE DE LA PAGE -->
-        <section class="page-hero" id="accueil">
-            <div class="container">
+        <!-- HERO -->
+        <section class="cc-hero">
+            <div class="container cc-hero-inner">
 
-                <p class="breadcrumb">
-                    <a href="index.html">Accueil</a> /
-                    <a href="index.html#formations">Formations</a>
-                </p>
+                <a href="index.html#formations" class="cc-back">
+                    ← Retour aux formations
+                </a>
 
-                <span class="small-title">NIVEAU 5</span>
-                <h1>TP Responsable de Petite et Moyenne Structure</h1>
-                <p>Une formation axée sur la gestion et le pilotage d'une structure.</p>
+                <div class="cc-hero-content">
+
+                    <div class="cc-hero-text">
+
+                        <span class="cc-eyebrow">FORMATION PROFESSIONNELLE</span>
+
+                        <h1>Responsable de<br>Petite et Moyenne Structure</h1>
+
+                        <p>
+                            Une formation axée sur la gestion,
+                            l'organisation et le pilotage d'une structure.
+                        </p>
+
+                        <div class="cc-hero-tags">
+                            <span>Titre professionnel</span>
+                            <span>Niveau 5</span>
+                            <span>RPMS</span>
+                        </div>
+
+                        <a href="#cc-contact" class="cc-hero-button">
+                            Demander des renseignements
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                    <div class="cc-hero-visual">
+
+                        <div class="cc-visual-card">
+                            <span class="cc-visual-label">VOTRE FORMATION</span>
+
+                            <strong>Gestion<br>et pilotage d'activité.</strong>
+
+                            <div class="cc-visual-line"></div>
+
+                            <p>
+                                Organisation · Gestion · Management
+                            </p>
+                        </div>
+
+                        <div class="cc-visual-number">05</div>
+
+                    </div>
+
+                </div>
 
             </div>
         </section>
 
-        <!-- CONTENU -->
-        <section class="section">
-            <div class="container detail-layout">
+        <!-- INFORMATIONS RAPIDES -->
+        <section class="cc-info-bar">
+            <div class="container cc-info-grid">
 
-                <div>
-                    <h2>Présentation</h2>
-
-                    <p>
-                        Cette formation prépare à exercer des fonctions de
-                        responsabilité au sein d'une petite ou moyenne structure.
-                        Les détails du parcours sont à confirmer avec DC Formation.
-                    </p>
-
-                    <h2 class="detail-subtitle">Informations pratiques</h2>
-
-                    <ul class="detail-list">
-                        <li>
-                            <strong>Niveau du titre professionnel</strong>
-                            <span>Niveau 5</span>
-                        </li>
-
-                        <li>
-                            <strong>Objectifs de la formation</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Compétences développées</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Programme</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Durée</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Conditions d'accès</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-
-                        <li>
-                            <strong>Modalités de formation</strong>
-                            <span>À confirmer avec DC Formation.</span>
-                        </li>
-                    </ul>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Certification</span>
+                    <strong>Titre professionnel</strong>
                 </div>
 
-                <aside class="presentation-box">
-                    <h3>Une question sur cette formation ?</h3>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Niveau</span>
+                    <strong>Niveau 5</strong>
+                </div>
 
-                    <p>
-                        Contactez DC Formation pour connaître les modalités
-                        d'inscription ou de candidature.
-                    </p>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Domaine</span>
+                    <strong>Gestion et management</strong>
+                </div>
 
-                    <p>
-                        <a href="tel:0782648131">07 82 64 81 31</a><br>
-                        <a href="mailto:laurent.amiens@csform.fr">laurent.amiens@csform.fr</a>
-                    </p>
-
-                    <a href="index.html#contact" class="btn btn-primary btn-dark">
-                        Nous contacter
-                    </a>
-                </aside>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Lieu</span>
+                    <strong>Orléans</strong>
+                </div>
 
             </div>
+        </section>
 
-            <div class="container back-link">
-                <a href="index.html#formations">← Retour aux formations</a>
+        <!-- PRESENTATION -->
+        <section class="cc-section">
+            <div class="container">
+
+                <div class="cc-intro-grid">
+
+                    <div>
+                        <span class="cc-section-label">DÉCOUVRIR LA FORMATION</span>
+
+                        <h2>Le métier de responsable de structure</h2>
+                    </div>
+
+                    <div class="cc-intro-text">
+
+                        <p>
+                            Cette formation prépare à exercer des fonctions
+                            de responsabilité au sein d'une petite ou moyenne
+                            structure.
+                        </p>
+
+                        <p>
+                            Elle aborde les enjeux liés à la gestion,
+                            à l'organisation et au pilotage d'une structure.
+                            Les détails du parcours restent à confirmer
+                            avec DC Formation.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INFORMATIONS SUR LA FORMATION -->
+        <section class="cc-section cc-training">
+            <div class="container">
+
+                <div class="cc-heading">
+
+                    <span class="cc-section-label">VOTRE PARCOURS</span>
+
+                    <h2>Les informations sur la formation</h2>
+
+                    <p>
+                        Retrouvez les principales informations pratiques
+                        concernant le parcours RPMS.
+                    </p>
+
+                </div>
+
+                <div class="cc-training-grid">
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">01</span>
+                        <h3>Objectifs de la formation</h3>
+                        <p>
+                            Les objectifs pédagogiques détaillés restent
+                            à confirmer avec DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">02</span>
+                        <h3>Compétences développées</h3>
+                        <p>
+                            Les compétences visées seront précisées
+                            après validation par le centre.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">03</span>
+                        <h3>Programme</h3>
+                        <p>
+                            Le programme détaillé de la formation reste
+                            à confirmer avec DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">04</span>
+                        <h3>Durée de la formation</h3>
+                        <p>
+                            La durée de la formation reste à confirmer
+                            avec DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">05</span>
+                        <h3>Conditions d'accès</h3>
+                        <p>
+                            Les conditions d'accès et les prérequis sont
+                            à confirmer avec DC Formation.
+                        </p>
+                    </article>
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">06</span>
+                        <h3>Modalités de formation</h3>
+                        <p>
+                            Les modalités d'organisation seront précisées
+                            par le centre.
+                        </p>
+                    </article>
+
+                </div>
+
+                <p class="cc-note">
+                    Les informations pédagogiques et les modalités définitives
+                    restent à valider auprès de DC Formation.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="cc-contact" id="cc-contact">
+            <div class="container cc-contact-inner">
+
+                <div>
+
+                    <span class="cc-section-label">DC FORMATION · ORLÉANS</span>
+
+                    <h2>Un projet de formation ?</h2>
+
+                    <p>
+                        Contactez DC Formation pour obtenir des renseignements
+                        sur le TP Responsable de Petite et Moyenne Structure.
+                    </p>
+
+                </div>
+
+                <div class="cc-contact-actions">
+
+                    <a href="tel:0782648131" class="cc-contact-primary">
+                        07 82 64 81 31
+                    </a>
+
+                    <a href="mailto:laurent.amiens@csform.fr"
+                       class="cc-contact-secondary">
+                        Envoyer un e-mail →
+                    </a>
+
+                </div>
+
             </div>
         </section>
 
@@ -147,16 +288,13 @@
 
             <p>
                 © <span id="current-year"></span>
-                DC Formation. Tous droits réservés.
+                DC Formation - Tous droits réservés
             </p>
 
             <a href="mentions-legales.html">Mentions légales</a>
-
-            <a href="#accueil">Retour en haut ↑</a>
 
         </div>
     </footer>
 
 </body>
 </html>
-

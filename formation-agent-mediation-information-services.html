@@ -1,123 +1,226 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Agent de Médiation, Information et Services | DC Formation</title>
+    <title>TP Agent de Médiation, Information et Services | DC Formation</title>
 
-    <meta name="description" content="Découvrez la formation Agent de Médiation, Information et Services (AMIS) proposée par DC Formation à Orléans.">
+    <meta name="description" content="Découvrez le titre professionnel Agent de Médiation, Information et Services (AMIS) de DC Formation à Orléans.">
 
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <!-- EN-TÊTE -->
+    <!-- HEADER -->
     <header class="header">
         <div class="container header-content">
 
-            <a href="index.html" class="logo">
-                <img src="logo-dc-form.jpg" alt="DC Formation">
+            <a href="index.html#accueil" class="logo">
+                <img src="logo-dc-form.jpg" alt="Logo DC Formation">
             </a>
 
-            <button class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <button class="menu-toggle"
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
                 ☰
             </button>
 
-            <nav class="navigation">
-                <a href="index.html">Accueil</a>
-                <a href="index.html#formations">Nos formations</a>
-                <a href="index.html#centre">Le centre</a>
+            <nav class="navigation" id="main-navigation">
+                <a href="index.html#accueil">Accueil</a>
+                <a href="index.html#presentation">Présentation</a>
+                <a href="index.html#formations">Formations</a>
+                <a href="index.html#accompagnement">Accompagnement</a>
                 <a href="index.html#entreprises">Entreprises</a>
-                <a href="index.html#contact">Contact</a>
+                <a href="index.html#partenaires">Partenaires</a>
+                <a href="index.html#contact" class="nav-contact">Contact</a>
             </nav>
 
         </div>
     </header>
 
-
-    <!-- PRÉSENTATION -->
     <main>
 
-        <section class="formation-hero">
-            <div class="container">
+        <!-- HERO -->
+        <section class="cc-hero">
+            <div class="container cc-hero-inner">
 
-                <a href="index.html#formations" class="back-link">
+                <a href="index.html#formations" class="cc-back">
                     ← Retour aux formations
                 </a>
 
-                <span class="formation-level">Titre professionnel - Niveau 3</span>
+                <div class="cc-hero-content">
 
-                <h1>Agent de Médiation, Information et Services</h1>
+                    <div class="cc-hero-text">
 
-                <p>
-                    La formation AMIS prépare aux métiers de la médiation
-                    et de l'accompagnement des publics dans différents
-                    espaces de vie et de services.
-                </p>
+                        <span class="cc-eyebrow">FORMATION PROFESSIONNELLE</span>
+
+                        <h1>Agent de Médiation,<br>Information et Services</h1>
+
+                        <p>
+                            Se former aux métiers de la médiation,
+                            de l'information et de l'accompagnement des publics.
+                        </p>
+
+                        <div class="cc-hero-tags">
+                            <span>Titre professionnel</span>
+                            <span>Niveau 3</span>
+                            <span>AMIS</span>
+                        </div>
+
+                        <a href="#cc-contact" class="cc-hero-button">
+                            Demander des renseignements
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                    <div class="cc-hero-visual">
+
+                        <div class="cc-visual-card">
+                            <span class="cc-visual-label">VOTRE FORMATION</span>
+
+                            <strong>Médiation,<br>écoute et accompagnement.</strong>
+
+                            <div class="cc-visual-line"></div>
+
+                            <p>
+                                Accueil · Information · Services
+                            </p>
+                        </div>
+
+                        <div class="cc-visual-number">03</div>
+
+                    </div>
+
+                </div>
 
             </div>
         </section>
 
+        <!-- INFORMATIONS RAPIDES -->
+        <section class="cc-info-bar">
+            <div class="container cc-info-grid">
 
-        <!-- CONTENU -->
-        <section class="formation-content">
-            <div class="container">
-
-                <div class="formation-intro">
-                    <h2>Présentation de la formation</h2>
-
-                    <p>
-                        L'Agent de Médiation, Information et Services intervient
-                        auprès de différents publics afin de faciliter les échanges,
-                        informer les personnes et contribuer au maintien d'un
-                        environnement serein.
-                    </p>
-
-                    <p>
-                        Il peut être amené à accueillir, orienter et accompagner
-                        les usagers, tout en favorisant le dialogue et la prévention
-                        des situations de tension.
-                    </p>
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Certification</span>
+                    <strong>Titre professionnel</strong>
                 </div>
 
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Niveau</span>
+                    <strong>Niveau 3</strong>
+                </div>
 
-                <div class="formation-details-grid">
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Domaine</span>
+                    <strong>Médiation et services</strong>
+                </div>
 
-                    <article class="formation-detail-card">
+                <div class="cc-info-item">
+                    <span class="cc-info-label">Lieu</span>
+                    <strong>Orléans</strong>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PRESENTATION -->
+        <section class="cc-section">
+            <div class="container">
+
+                <div class="cc-intro-grid">
+
+                    <div>
+                        <span class="cc-section-label">DÉCOUVRIR LA FORMATION</span>
+
+                        <h2>Un métier tourné vers les autres</h2>
+                    </div>
+
+                    <div class="cc-intro-text">
+
+                        <p>
+                            L'Agent de Médiation, Information et Services
+                            intervient auprès de différents publics afin
+                            de faciliter les échanges, informer les personnes
+                            et contribuer au maintien d'un environnement serein.
+                        </p>
+
+                        <p>
+                            Il peut être amené à accueillir, orienter et
+                            accompagner les usagers, tout en favorisant
+                            le dialogue et la prévention des situations de tension.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INFORMATIONS SUR LA FORMATION -->
+        <section class="cc-section cc-training">
+            <div class="container">
+
+                <div class="cc-heading">
+
+                    <span class="cc-section-label">VOTRE PARCOURS</span>
+
+                    <h2>Les informations sur la formation</h2>
+
+                    <p>
+                        Retrouvez les principales informations pratiques
+                        concernant le parcours AMIS.
+                    </p>
+
+                </div>
+
+                <div class="cc-training-grid">
+
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">01</span>
                         <h3>Objectifs de la formation</h3>
                         <p>
-                            Les objectifs pédagogiques détaillés seront
-                            confirmés avec DC Formation.
+                            Les objectifs pédagogiques détaillés restent
+                            à confirmer avec DC Formation.
                         </p>
                     </article>
 
-                    <article class="formation-detail-card">
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">02</span>
                         <h3>Compétences développées</h3>
                         <p>
-                            Le programme et les compétences visées seront
-                            confirmés avec DC Formation.
+                            Les compétences visées seront précisées
+                            après validation par le centre.
                         </p>
                     </article>
 
-                    <article class="formation-detail-card">
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">03</span>
                         <h3>Programme</h3>
                         <p>
-                            Le programme détaillé de la formation sera
-                            communiqué après validation par le centre.
+                            Le programme détaillé de la formation reste
+                            à confirmer avec DC Formation.
                         </p>
                     </article>
 
-                    <article class="formation-detail-card">
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">04</span>
                         <h3>Durée de la formation</h3>
                         <p>
-                            Durée à confirmer avec DC Formation.
+                            La durée de la formation reste à confirmer
+                            avec DC Formation.
                         </p>
                     </article>
 
-                    <article class="formation-detail-card">
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">05</span>
                         <h3>Conditions d'accès</h3>
                         <p>
                             Les conditions d'accès et les prérequis sont
@@ -125,36 +228,53 @@
                         </p>
                     </article>
 
-                    <article class="formation-detail-card">
+                    <article class="cc-training-card">
+                        <span class="cc-training-icon">06</span>
                         <h3>Modalités de formation</h3>
                         <p>
                             Les modalités d'organisation seront précisées
-                            par DC Formation.
+                            par le centre.
                         </p>
                     </article>
 
                 </div>
 
+                <p class="cc-note">
+                    Les informations pédagogiques et les modalités définitives
+                    restent à valider auprès de DC Formation.
+                </p>
 
-                <!-- CONTACT -->
-                <div class="formation-contact">
-                    <h2>Intéressé par cette formation ?</h2>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="cc-contact" id="cc-contact">
+            <div class="container cc-contact-inner">
+
+                <div>
+
+                    <span class="cc-section-label">DC FORMATION · ORLÉANS</span>
+
+                    <h2>Vous souhaitez en savoir plus ?</h2>
 
                     <p>
-                        Contactez DC Formation pour obtenir davantage
-                        d'informations sur cette formation et les modalités
-                        d'inscription.
+                        Contactez DC Formation pour obtenir des renseignements
+                        sur le titre professionnel AMIS et les modalités d'inscription.
                     </p>
 
-                    <div class="formation-contact-buttons">
-                        <a href="tel:0782648131" class="btn-primary">
-                            07 82 64 81 31
-                        </a>
+                </div>
 
-                        <a href="mailto:laurent.amiens@csform.fr" class="btn-secondary">
-                            Envoyer un e-mail
-                        </a>
-                    </div>
+                <div class="cc-contact-actions">
+
+                    <a href="tel:0782648131" class="cc-contact-primary">
+                        07 82 64 81 31
+                    </a>
+
+                    <a href="mailto:laurent.amiens@csform.fr"
+                       class="cc-contact-secondary">
+                        Envoyer un e-mail →
+                    </a>
+
                 </div>
 
             </div>
@@ -162,18 +282,19 @@
 
     </main>
 
-
-    <!-- PIED DE PAGE -->
+    <!-- FOOTER -->
     <footer class="footer">
-        <div class="container">
-            <p>© <span id="current-year"></span> DC Formation - Tous droits réservés</p>
+        <div class="container footer-content">
+
+            <p>
+                © <span id="current-year"></span>
+                DC Formation - Tous droits réservés
+            </p>
 
             <a href="mentions-legales.html">Mentions légales</a>
+
         </div>
     </footer>
-
-
-    <script src="script.js"></script>
 
 </body>
 </html>
