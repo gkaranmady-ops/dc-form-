@@ -2540,3 +2540,49 @@ img {
 #no-result[hidden] {
     display: none !important;
 }
+
+/* Correction de la structure du bandeau RPMS */
+
+.cc-hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.cc-hero-content {
+    display: block;
+    min-width: 0;
+}
+
+.cc-hero-content h1 {
+    max-width: 650px;
+}
+
+.cc-hero-content p {
+    max-width: 570px;
+    color: #e0eaf2;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.cc-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 25px 0;
+}
+
+.cc-tags span {
+    padding: 9px 15px;
+    border: 1px solid #7894aa;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+@media (max-width: 850px) {
+    .cc-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
