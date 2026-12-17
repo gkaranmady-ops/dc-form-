@@ -1,14 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <meta name="description" content="Mentions légales du site DC FORM.">
 
     <title>Mentions légales | DC FORM</title>
 
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
@@ -23,11 +25,12 @@
 
             <button class="menu-toggle"
                     aria-label="Ouvrir le menu"
-                    aria-expanded="false">
+                    aria-expanded="false"
+                    aria-controls="main-navigation">
                 ☰
             </button>
 
-            <nav class="navigation">
+            <nav class="navigation" id="main-navigation">
                 <a href="index.html">Accueil</a>
                 <a href="index.html#formations">Nos formations</a>
                 <a href="index.html#contact">Contact</a>
@@ -35,7 +38,6 @@
 
         </div>
     </header>
-
 
     <main class="legal-page">
 
@@ -52,9 +54,9 @@
                     <h1>Mentions légales</h1>
 
                     <p>
-                        Retrouvez sur cette page les informations
-                        relatives à l'éditeur du site, à son hébergement
-                        et à ses conditions d'utilisation.
+                        Retrouvez sur cette page les informations relatives
+                        à l'éditeur du site, à son hébergement et à ses
+                        conditions d'utilisation.
                     </p>
 
                 </div>
@@ -83,12 +85,10 @@
 
         <!-- CONTENU -->
         <section class="legal-main">
-
             <div class="container legal-layout">
 
                 <!-- SOMMAIRE -->
                 <aside class="legal-sidebar">
-
                     <div class="legal-sidebar-inner">
 
                         <span class="legal-sidebar-title">
@@ -115,7 +115,6 @@
                         </div>
 
                     </div>
-
                 </aside>
 
 
@@ -174,7 +173,12 @@
                                 </div>
 
                                 <div>
-                                    <span>Numéro SIRET</span>
+                                    <span>SIRET du siège social</span>
+                                    <strong>105 506 968 00012</strong>
+                                </div>
+
+                                <div>
+                                    <span>SIRET de l'établissement d'Orléans</span>
                                     <strong>105 506 968 00046</strong>
                                 </div>
 
@@ -199,7 +203,6 @@
                                 </div>
 
                             </div>
-
                         </div>
 
                     </section>
@@ -215,23 +218,33 @@
                         <h2>Adresse de DC FORM</h2>
 
                         <p>
-                            Pour toute demande, vous pouvez retrouver
-                            DC FORM à l'adresse suivante :
+                            Le siège social de DC FORM est situé à l'adresse suivante :
                         </p>
 
                         <div class="legal-address">
 
                             <span class="legal-address-label">
-                                ADRESSE
+                                SIÈGE SOCIAL
                             </span>
 
-                            <strong>
-                                24 boulevard Alexandre Martin
-                            </strong>
+                            <strong>14 rue d'Angleterre</strong>
+                            <span>45000 Orléans, France</span>
 
-                            <span>
-                                45000 Orléans, France
+                        </div>
+
+                        <p>
+                            L'établissement de DC FORM accueillant le public
+                            à Orléans est situé à l'adresse suivante :
+                        </p>
+
+                        <div class="legal-address">
+
+                            <span class="legal-address-label">
+                                ÉTABLISSEMENT D'ORLÉANS
                             </span>
+
+                            <strong>24 boulevard Alexandre Martin</strong>
+                            <span>45000 Orléans, France</span>
 
                         </div>
 
@@ -370,21 +383,15 @@
 
                             <div>
                                 <span>ADRESSE</span>
-
-                                <strong>
-                                    24 boulevard Alexandre Martin
-                                </strong>
-
-                                <p>
-                                    45000 Orléans, France
-                                </p>
+                                <strong>24 boulevard Alexandre Martin</strong>
+                                <p>45000 Orléans, France</p>
                             </div>
 
                             <div>
                                 <span>TÉLÉPHONE</span>
 
-                                <a href="tel:0782648131">
-                                    07 82 64 81 31
+                                <a href="tel:0686679242">
+                                    06 86 67 92 42
                                 </a>
                             </div>
 
@@ -413,9 +420,7 @@
                     </div>
 
                 </div>
-
             </div>
-
         </section>
 
     </main>
@@ -423,12 +428,10 @@
 
     <!-- FOOTER -->
     <footer class="footer">
-
         <div class="container footer-content">
 
             <p>
-                © <span id="current-year"></span>
-                DC FORM — Tous droits réservés.
+                © 2026 DC Form. Tous droits réservés.
             </p>
 
             <a href="mentions-legales.html">
@@ -444,11 +447,7 @@
             </a>
 
         </div>
-
     </footer>
-
-
-    <script src="script.js" defer></script>
 
 </body>
 </html>

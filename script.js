@@ -15,33 +15,26 @@ function closeMenu() {
 }
 
 if (menuButton && navigation) {
-
-    // Ouvrir et fermer le menu
     menuButton.addEventListener("click", () => {
         navigation.classList.toggle("active");
 
-        const menuIsOpen = navigation.classList.contains("active");
+        const isOpen = navigation.classList.contains("active");
 
-        menuButton.setAttribute("aria-expanded", menuIsOpen);
+        menuButton.setAttribute("aria-expanded", String(isOpen));
         menuButton.setAttribute(
             "aria-label",
-            menuIsOpen ? "Fermer le menu" : "Ouvrir le menu"
+            isOpen ? "Fermer le menu" : "Ouvrir le menu"
         );
     });
 
-    // Fermer après avoir cliqué sur un lien
     navigation.querySelectorAll("a").forEach(link => {
         link.addEventListener("click", closeMenu);
     });
 
-    // Fermer avec la touche Échap
     document.addEventListener("keydown", event => {
-        if (event.key === "Escape") {
-            closeMenu();
-        }
+        if (event.key === "Escape") closeMenu();
     });
 
-    // Fermer en cliquant à l'extérieur
     document.addEventListener("click", event => {
         if (
             navigation.classList.contains("active") &&
@@ -52,11 +45,8 @@ if (menuButton && navigation) {
         }
     });
 
-    // Fermer si on repasse sur un grand écran
     window.addEventListener("resize", () => {
-        if (window.innerWidth > 900) {
-            closeMenu();
-        }
+        if (window.innerWidth > 900) closeMenu();
     });
 }
 
@@ -72,29 +62,26 @@ const noResult = document.querySelector("#no-result");
 
 let selectedLevel = "all";
 
-function filterFormations() {
-
-    if (!searchInput) return;
-
-    const searchValue = searchInput.value
-        .trim()
+function normalizeText(text) {
+    return text
         .toLowerCase()
         .normalize("NFD")
-        .replace(/[\u0300-\u036f]/g, "");
+        .replace(/[\u0300-\u036f]/g, "")
+        .trim();
+}
+
+function filterFormations() {
+    const searchValue = searchInput
+        ? normalizeText(searchInput.value)
+        : "";
 
     let visibleCards = 0;
 
     formationCards.forEach(card => {
-
-        const cardText = card.textContent
-            .toLowerCase()
-            .normalize("NFD")
-            .replace(/[\u0300-\u036f]/g, "");
-
-        const cardLevel = card.dataset.level;
+        const cardText = normalizeText(card.textContent);
+        const cardLevel = card.getAttribute("data-level");
 
         const matchesSearch = cardText.includes(searchValue);
-
         const matchesLevel =
             selectedLevel === "all" ||
             cardLevel === selectedLevel;
@@ -103,30 +90,21 @@ function filterFormations() {
 
         card.hidden = !isVisible;
 
-        if (isVisible) {
-            visibleCards++;
-        }
+        if (isVisible) visibleCards++;
     });
 
-    // Afficher le message si aucun résultat
     if (noResult) {
-        noResult.hidden = visibleCards !== 0;
+        noResult.hidden = visibleCards > 0;
     }
 }
 
-
-// Recherche en temps réel
 if (searchInput) {
     searchInput.addEventListener("input", filterFormations);
 }
 
-
-// Gestion des boutons de niveau
 filterButtons.forEach(button => {
-
     button.addEventListener("click", () => {
-
-        selectedLevel = button.dataset.level;
+        selectedLevel = button.getAttribute("data-level") || "all";
 
         filterButtons.forEach(filter => {
             filter.classList.remove("active");
@@ -138,47 +116,42 @@ filterButtons.forEach(button => {
 
         filterFormations();
     });
-
 });
+
+// Afficher les formations au chargement
+filterFormations();
 
 
 // =====================================
 // BOUTONS EN SAVOIR PLUS
 // =====================================
 
-const detailButtons = document.querySelectorAll(".details-btn");
-
-detailButtons.forEach(button => {
-
+document.querySelectorAll(".details-btn").forEach(button => {
     button.addEventListener("click", () => {
-
         const details = button.nextElementSibling;
 
         if (!details) return;
 
         const isOpen = button.getAttribute("aria-expanded") === "true";
 
-        button.setAttribute("aria-expanded", !isOpen);
-
+        button.setAttribute("aria-expanded", String(!isOpen));
         details.hidden = isOpen;
 
-        // Modifier le texte sans supprimer le symbole +
-        const textNode = Array.from(button.childNodes)
-            .find(node => node.nodeType === Node.TEXT_NODE);
+        const textNode = Array.from(button.childNodes).find(
+            node => node.nodeType === Node.TEXT_NODE
+        );
 
         if (textNode) {
             textNode.textContent = isOpen
                 ? "En savoir plus "
                 : "Voir moins ";
         }
-
     });
-
 });
 
 
 // =====================================
-// ANNÉE AUTOMATIQUE DU FOOTER
+// ANNÉE DU FOOTER
 // =====================================
 
 const currentYear = document.querySelector("#current-year");
@@ -196,9 +169,7 @@ const contactForm = document.querySelector("#contact-form");
 const formMessage = document.querySelector("#form-message");
 
 if (contactForm) {
-
     contactForm.addEventListener("submit", event => {
-
         event.preventDefault();
 
         const name = document.querySelector("#name").value.trim();
@@ -223,18 +194,14 @@ if (contactForm) {
             "\n\nMessage :\n" + message
         );
 
-        const mailtoLink =
-            "mailto:" + emailDestination +
-            "?subject=" + emailSubject +
-            "&body=" + emailBody;
-
         if (formMessage) {
             formMessage.textContent =
                 "Votre logiciel de messagerie va s'ouvrir pour envoyer votre message.";
         }
 
-        window.location.href = mailtoLink;
-
+        window.location.href =
+            "mailto:" + emailDestination +
+            "?subject=" + emailSubject +
+            "&body=" + emailBody;
     });
-
 }
