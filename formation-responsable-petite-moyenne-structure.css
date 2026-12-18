@@ -769,3 +769,225 @@ img {
         animation-duration: .01ms !important;
     }
 }
+
+/* ADAPTATIONS RPMS — mêmes couleurs et même design que Négociateur Technico-Commercial */
+
+/* Titres des sections */
+.cc-section-heading {
+    max-width: 760px;
+    margin-bottom: 35px;
+}
+
+.cc-section-heading > p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.85;
+    margin-top: 10px;
+}
+
+/* Alternance des fonds de section */
+.cc-section.cc-section-alt {
+    background: var(--background);
+}
+
+/* Informations principales */
+.cc-info-item > span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Encadrés d'informations */
+.cc-intro-highlight {
+    padding: 28px 30px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+}
+
+.cc-intro-highlight h3 {
+    color: var(--navy);
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 16px;
+}
+
+.cc-intro-highlight ul {
+    padding-left: 20px;
+}
+
+.cc-intro-highlight li,
+.cc-intro-highlight p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 9px;
+}
+
+.cc-intro-highlight strong {
+    color: var(--navy);
+}
+
+.cc-intro-highlight p {
+    margin-top: 15px;
+}
+
+/* Cartes des objectifs et des débouchés */
+.cc-mission-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.cc-mission-card {
+    min-height: 150px;
+    padding: 27px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(24,54,80,.035);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.cc-mission-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(24,54,80,.09);
+}
+
+.cc-card-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 34px;
+    min-height: 30px;
+    padding: 5px 9px;
+    border-radius: 6px;
+    background: var(--blue-pale);
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.cc-mission-card h3 {
+    color: var(--navy);
+    font-size: 18px;
+    line-height: 1.45;
+    margin-top: 16px;
+}
+
+/* Contenu de la carte dans le bandeau principal */
+.cc-visual-content {
+    position: relative;
+    z-index: 1;
+}
+
+.cc-visual-content > span {
+    display: block;
+    color: var(--blue-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.cc-visual-content h2 {
+    color: var(--navy);
+    font-size: 25px;
+    line-height: 1.3;
+    margin: 0 0 14px;
+}
+
+.cc-visual-content p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* Contact */
+.cc-contact-content {
+    width: 100%;
+}
+
+.cc-contact .cc-eyebrow {
+    color: #b9d8ed;
+}
+
+.cc-contact-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 35px;
+    margin: 28px 0;
+}
+
+.cc-contact-details > div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cc-contact-details strong {
+    color: white;
+    font-size: 14px;
+}
+
+.cc-contact-details a,
+.cc-contact-details span {
+    color: #dce6ee;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.cc-contact .cc-hero-button {
+    margin-top: 8px;
+}
+
+/* Pied de page : structure utilisée dans la page RPMS */
+.footer > .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+}
+
+/* Ajustements tablette et mobile pour les éléments RPMS */
+@media screen and (max-width: 1000px) {
+    .cc-mission-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 900px) {
+    .cc-contact-details {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media screen and (max-width: 650px) {
+    .cc-mission-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cc-mission-card {
+        min-height: 0;
+        padding: 23px;
+    }
+
+    .cc-intro-highlight {
+        padding: 23px;
+    }
+
+    .cc-visual-content h2 {
+        font-size: 23px;
+    }
+
+    .cc-contact-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .footer > .container {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+}
